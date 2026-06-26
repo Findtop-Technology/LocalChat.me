@@ -1,0 +1,37 @@
+{
+  "source": "localchat.me-static-mini-app-center",
+  "redaction": "mini_app_catalog_metadata_only",
+  "generatedAt": "2026-06-17T16:41:11.608379Z",
+  "items": [
+    {
+      "id": "com.localchat.games.signal-grid",
+      "publisherId": "developer-project-whitelisted",
+      "title": "Signal Grid",
+      "version": "0.1.0",
+      "runtime": "h5Canvas",
+      "entrypoint": "pages/index/index.js",
+      "bridgeApiVersion": 1,
+      "permissions": [
+        "localStorage"
+      ],
+      "requiredCapabilities": [],
+      "reviewStatus": "approved",
+      "packageFormat": "lcma",
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "artifactUrl": "https://localchat.me/v1/mini-app-center/artifacts/developer-project-whitelisted/com.localchat.games.signal-grid/0.1.0/signal-grid-0.1.0.lcma",
+      "artifactSha256": "92a06d4c80fcb59ae491284f08b1a2ede0f4f7602407f6fc5a06177c160e8136",
+      "artifactSizeBytes": 301859,
+      "minLocalChatVersion": "1.1.0",
+      "releaseNotes": "First beta sample build with local word-grid play, hidden clue-giver key, safe word list, seeded replay, and pass-and-play scoring.",
+      "signature": "signal-grid-localchat-me-static-catalog",
+      "contentHash": "efde4a8ed536f1f57792af2f275e5efbed3bf0cadf39c21d5c58091a4c0d1c2a"
+    }
+  ],
+  "revokedPackageIds": []
+}

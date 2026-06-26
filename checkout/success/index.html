@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LocalChat Checkout Status</title>
+    <meta
+      name="description"
+      content="LocalChat checkout status: wait for verified payment processing and refresh the app for signed control-plane access."
+    />
+    <meta property="og:title" content="LocalChat Checkout Status" />
+    <meta
+      property="og:description"
+      content="Payment return page for LocalChat Event Pack. App access still depends on a signed control-plane grant."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://localchat.me/checkout/success/" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/brand/localchat_official_mark_64.png" />
+    <link rel="apple-touch-icon" href="/assets/brand/localchat_official_mark_180.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="checkout-status">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="LocalChat home">
+        <img class="brand-logo" src="/assets/brand/localchat_official_logo.webp" alt="" width="166" height="40" />
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only" data-i18n="openNav">Open navigation</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="/#product" data-i18n="navProduct">Product</a>
+        <a href="/#security" data-i18n="navSecurity">Security</a>
+        <a href="/#checkout" data-i18n="navCheckout">Event pack</a>
+        <a href="/#download" data-i18n="navDownload">Download</a>
+        <a href="/#help" data-i18n="navHelp">Help</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="language-picker">
+          <span class="sr-only" data-i18n="language">Language</span>
+          <select id="language-select" aria-label="Language">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+          </select>
+        </label>
+        <a class="header-cta" href="/#download" data-i18n="downloadApp">Download app</a>
+      </div>
+    </header>
+
+    <main class="checkout-status-page">
+      <section
+        class="checkout-status-panel"
+        data-public-checkout-status-page
+        data-checkout-outcome="success"
+        aria-labelledby="checkout-status-title"
+      >
+        <p class="section-kicker" data-i18n="checkoutStatusKicker">Checkout return</p>
+        <h1 id="checkout-status-title" data-i18n="checkoutStatusSuccessTitle">Payment is being verified</h1>
+        <p class="checkout-status-copy" data-i18n="checkoutStatusSuccessCopy">
+          Stripe returned you to LocalChat. Payment still needs to be verified by webhook before
+          LocalChat can issue a signed control-plane grant.
+        </p>
+        <div class="checkout-status-card" aria-live="polite">
+          <span class="checkout-status-badge" data-checkout-status-badge data-tone="pending" data-i18n="checkoutStatusChecking">
+            Checking status
+          </span>
+          <h2 data-checkout-status-heading data-i18n="checkoutStatusWaitingTitle">Waiting for verified payment</h2>
+          <p data-checkout-status-message data-i18n="checkoutStatusWaitingCopy">
+            Keep LocalChat installed. When the grant is issued, return to the app and refresh the control-plane status.
+          </p>
+          <dl class="checkout-status-details">
+            <div>
+              <dt data-i18n="checkoutStatusProductLabel">Product</dt>
+              <dd data-checkout-status-product>Event Pack</dd>
+            </div>
+            <div>
+              <dt data-i18n="checkoutStatusNextStepLabel">Next step</dt>
+              <dd data-checkout-status-next-step data-i18n="checkoutStatusNextStepChecking">Checking the payment webhook result</dd>
+            </div>
+            <div>
+              <dt data-i18n="checkoutStatusUpdatedLabel">Last update</dt>
+              <dd data-checkout-status-updated>--</dd>
+            </div>
+          </dl>
+          <div class="checkout-status-actions">
+            <button class="button button-primary" type="button" data-checkout-status-refresh>
+              <span data-i18n="checkoutStatusRefresh">Refresh status</span>
+            </button>
+            <a class="button button-secondary" href="/#download" data-i18n="checkoutStatusOpenApp">Open LocalChat</a>
+          </div>
+        </div>
+        <p class="checkout-status-note" data-i18n="checkoutStatusBoundaryNote">
+          This page cannot unlock paid features. The app unlocks only after it receives a signed LocalChat control-plane grant.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img class="footer-logo" src="/assets/brand/localchat_official_logo.webp" alt="LocalChat" width="116" height="28" />
+      </div>
+      <p>Send it nearby. Keep it local.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/privacy.html" data-i18n="privacyPolicy">Privacy policy</a>
+        <a href="/terms.html" data-i18n="termsOfUse">Terms of use</a>
+        <a href="/#checkout" data-i18n="navCheckout">Event pack</a>
+      </nav>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

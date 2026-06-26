@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LocalChat - Chat, share, call, and play nearby</title>
+    <meta
+      name="description"
+      content="LocalChat is a LAN-first nearby social space for chat, fast local file transfer, voice/video calls, and social games on the same Wi-Fi, hotspot, LAN, or intranet. No account required and no cloud upload for normal LAN transfers."
+    />
+    <meta property="og:title" content="LocalChat - Chat, share, call, and play nearby" />
+    <meta
+      property="og:description"
+      content="Chat, share files, call, and play with nearby devices on the same local network. No account required and no cloud upload for normal LAN transfers."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://localchat.me/" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/localchat_official_mark_64.png" />
+    <link rel="apple-touch-icon" href="assets/brand/localchat_official_mark_180.png" />
+    <link rel="stylesheet" href="styles.css?v=lan-social-20260620" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="LocalChat home">
+        <img class="brand-logo" src="assets/brand/localchat_official_logo.webp" alt="" width="166" height="40" />
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only" data-i18n="openNav">Open navigation</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#product" data-i18n="navFeatures">Features</a>
+        <a href="#use-cases" data-i18n="navUseCases">Use cases</a>
+        <a href="#lan-games" data-i18n="navLanGames">LAN Games</a>
+        <a href="#security" data-i18n="navSecurity">Security</a>
+        <a href="#help" data-i18n="navDocs">Docs</a>
+        <a href="#download" data-i18n="navDownload">Download</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="language-picker">
+          <span class="sr-only" data-i18n="language">Language</span>
+          <select id="language-select" aria-label="Language">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+          </select>
+        </label>
+        <a class="header-cta" href="#download" data-i18n="downloadApp">Download app</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero lan-hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span></span>
+            <span data-i18n="lanHeroEyebrow">LAN-first nearby social space</span>
+          </div>
+          <h1>
+            <span>LocalChat</span>
+            <span data-i18n="lanHeroTitle">Chat, share, call, and play nearby.</span>
+          </h1>
+          <p data-i18n="lanHeroCopy">
+            No account. No cloud upload for normal LAN transfers. Bring nearby phones,
+            computers, tablets, and game tables together on the same Wi-Fi, hotspot, LAN,
+            or intranet.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#download" data-platform-target="macos">
+              <span aria-hidden="true">↓</span>
+              <span data-i18n="downloadApp">Download app</span>
+            </a>
+            <a class="button button-secondary" href="#product" data-i18n="lanHeroSecondary">See how it works</a>
+          </div>
+          <div class="platform-row" aria-label="LocalChat promises">
+            <span data-i18n="lanPromiseNoAccount">No account required</span>
+            <span data-i18n="lanPromiseNoCloud">No cloud upload for LAN transfers</span>
+            <span class="muted" data-i18n="lanPromiseRemote">Remote rooms exchange connection info only</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="LocalChat product preview">
+          <img
+            src="assets/lan-social/product_lan_social_showcase_v1.webp"
+            alt="LocalChat desktop and mobile interfaces showing nearby chat, file transfer, LAN calls, and social games"
+            width="1536"
+            height="1024"
+            data-i18n-attr="alt:lanHeroImageAlt"
+          />
+        </div>
+      </section>
+
+      <section class="trust-strip lan-trust" aria-label="LocalChat nearby tools">
+        <article>
+          <span class="icon-badge" aria-hidden="true">C</span>
+          <div>
+            <h2 data-i18n="lanTrustChatTitle">Nearby chat</h2>
+            <p data-i18n="lanTrustChatCopy">Message nearby people and devices without creating an internet account.</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon-badge" aria-hidden="true">⇄</span>
+          <div>
+            <h2 data-i18n="lanTrustTransferTitle">Fast local transfer</h2>
+            <p data-i18n="lanTrustTransferCopy">Send photos, videos, folders, exports, notes, and documents over the LAN.</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon-badge" aria-hidden="true">AV</span>
+          <div>
+            <h2 data-i18n="lanTrustCallTitle">LAN voice/video calls</h2>
+            <p data-i18n="lanTrustCallCopy">Start nearby calls with signaling over the app's encrypted local channel.</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon-badge" aria-hidden="true">G</span>
+          <div>
+            <h2 data-i18n="lanTrustGamesTitle">LAN games</h2>
+            <p data-i18n="lanTrustGamesCopy">Open casual social play nearby. No cash, no prizes, no redeemable chips.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section product-experience" id="product">
+        <div class="section-heading">
+          <p data-i18n="navFeatures">Features</p>
+          <h2 data-i18n="lanFeaturesTitle">Everything nearby, in one local space.</h2>
+          <span data-i18n="lanFeaturesCopy">Chat, files, voice/video calls, and games stay organized around the devices and groups already around you.</span>
+        </div>
+        <div class="feature-showcase">
+          <div class="feature-showcase-copy">
+            <article>
+              <strong data-i18n="lanFeatureNearbyTitle">Nearby devices</strong>
+              <span data-i18n="lanFeatureNearbyCopy">Discover reachable phones and computers on the same LAN, or connect by manual address.</span>
+            </article>
+            <article>
+              <strong data-i18n="lanFeaturePairingTitle">Scan or code pairing</strong>
+              <span data-i18n="lanFeaturePairingCopy">Use a QR code or connection code when a temporary group needs a trusted session quickly.</span>
+            </article>
+            <article>
+              <strong data-i18n="lanFeatureChatFilesTitle">Chat with files</strong>
+              <span data-i18n="lanFeatureChatFilesCopy">Keep messages, links, images, voice notes, screenshots, folders, and transfers in one conversation.</span>
+            </article>
+            <article>
+              <strong data-i18n="lanFeatureCallsTitle">LAN voice/video calls</strong>
+              <span data-i18n="lanFeatureCallsCopy">Represent calls as camera, microphone, and end-call controls, with media kept between the chosen devices.</span>
+            </article>
+          </div>
+          <figure>
+            <img src="assets/lan-social/product_lan_social_showcase_v1.webp" alt="LocalChat workspace with nearby devices, file transfer, chat, calls, and a game table" width="1536" height="1024" loading="lazy" data-i18n-attr="alt:lanProductImageAlt" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section use-cases-section" id="use-cases">
+        <div class="section-heading">
+          <p data-i18n="navUseCases">Use cases</p>
+          <h2 data-i18n="lanUseCasesTitle">Built for people already nearby.</h2>
+          <span data-i18n="lanUseCasesCopy">Home, studio, office, classroom, travel, and temporary groups can chat, share, call, and play over the local network.</span>
+        </div>
+        <div class="use-case-layout">
+          <figure>
+            <img src="assets/lan-social/use_cases_collage_v1.webp?v=official-logo-20260620" alt="LocalChat local network use cases collage" width="1536" height="1024" loading="lazy" data-i18n-attr="alt:lanUseCasesImageAlt" />
+          </figure>
+          <div class="use-case-list">
+            <article>
+              <strong data-i18n="lanUsePersonalTitle">Personal device handoff</strong>
+              <span data-i18n="lanUsePersonalCopy">Move photos, videos, screenshots, notes, and documents between your phone, Mac, PC, and tablet.</span>
+            </article>
+            <article>
+              <strong data-i18n="lanUseCreatorTitle">Creator and studio files</strong>
+              <span data-i18n="lanUseCreatorCopy">Send footage, design files, project folders, and exports without cloud upload or chat-app compression.</span>
+            </article>
+            <article>
+              <strong data-i18n="lanUseGroupsTitle">Temporary local groups</strong>
+              <span data-i18n="lanUseGroupsCopy">Exchange handouts, lab data, meeting decks, exhibition materials, site photos, and field documents.</span>
+            </article>
+            <article>
+              <strong data-i18n="lanUseWeakTitle">Weak external network</strong>
+              <span data-i18n="lanUseWeakCopy">Keep working on hotel Wi-Fi, a phone hotspot, office intranet, or field LAN when internet upload is slow.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section lan-games-section" id="lan-games">
+        <div class="lan-games-copy">
+          <p class="section-kicker" data-i18n="navLanGames">LAN Games</p>
+          <h2 data-i18n="lanGamesTitle">Turn a local network into game night.</h2>
+          <p data-i18n="lanGamesCopy">
+            Start casual multiplayer games with nearby people. LocalChat keeps game language
+            social: no cash, no real-money gambling, no cash prizes, and no redeemable chips.
+          </p>
+          <div class="checkout-facts" aria-label="LAN game guardrails">
+            <span data-i18n="lanGamesFactSocial">Social play</span>
+            <span data-i18n="lanGamesFactNoCash">No cash</span>
+            <span data-i18n="lanGamesFactNoChips">No redeemable chips</span>
+          </div>
+        </div>
+        <figure>
+          <img src="assets/lan-social/lan_games_showcase_v1.webp?v=official-logo-20260620" alt="LocalChat LAN social games table with nearby players" width="1536" height="1024" loading="lazy" data-i18n-attr="alt:lanGamesImageAlt" />
+        </figure>
+      </section>
+
+      <section class="section security-section" id="security">
+        <div class="security-copy">
+          <p class="section-kicker" data-i18n="lanSecurityKicker">Security & Privacy</p>
+          <h2 data-i18n="lanSecurityTitle">Local-first by default.</h2>
+          <p data-i18n="lanSecurityCopy">
+            Normal LAN chats, files, and voice/video calls move between the devices you choose.
+            LocalChat does not require an internet account and does not upload normal LAN transfer
+            content to a cloud relay.
+          </p>
+        </div>
+        <div class="security-list">
+          <div>
+            <strong data-i18n="lanSecurityNoCloudTitle">No cloud relay for normal LAN transfers</strong>
+            <span data-i18n="lanSecurityNoCloudCopy">Files and messages stay between reachable devices on your network.</span>
+          </div>
+          <div>
+            <strong data-i18n="lanSecurityRemoteTitle">Remote rooms are connection exchange</strong>
+            <span data-i18n="lanSecurityRemoteCopy">Remote rooms help exchange connection information; they are not bulk file transfer storage.</span>
+          </div>
+          <div>
+            <strong data-i18n="lanSecurityApproveTitle">You approve receiving</strong>
+            <span data-i18n="lanSecurityApproveCopy">Connections, accepts, permissions, and save locations remain under your control.</span>
+          </div>
+        </div>
+        <figure class="security-visual">
+          <img src="assets/lan-social/security_local_first_showcase_v1.webp" alt="LocalChat local-first security and privacy diagram" width="1536" height="1024" loading="lazy" data-i18n-attr="alt:lanSecurityImageAlt" />
+        </figure>
+      </section>
+
+      <section class="section checkout-section" id="checkout" aria-labelledby="checkout-title">
+        <div class="checkout-copy">
+          <p class="section-kicker">Event Pack</p>
+          <h2 id="checkout-title" data-i18n="checkoutTitle">Unlock event leaderboards for a short-run LocalChat event</h2>
+          <p data-i18n="checkoutCopy">
+            Start a hosted Stripe checkout for the first LocalChat commercial pilot. Payment does not unlock the app by itself; LocalChat refreshes the signed control-plane grant after the verified payment webhook is processed.
+          </p>
+          <div class="checkout-facts" aria-label="Event pack facts">
+            <span data-i18n="checkoutFactPrice">Server-priced by product metadata</span>
+            <span data-i18n="checkoutFactDuration">7-day event pack</span>
+            <span data-i18n="checkoutFactCapability">Capability: event leaderboards</span>
+          </div>
+        </div>
+        <form class="checkout-form" data-public-checkout-form>
+          <input type="hidden" name="productId" value="event-pack-weekend" />
+          <label>
+            <span data-i18n="checkoutSubjectScopeLabel">Scope</span>
+            <select name="subjectScope">
+              <option value="event" data-i18n="checkoutScopeEvent">Event</option>
+              <option value="venue" data-i18n="checkoutScopeVenue">Venue</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="checkoutSubjectIdLabel">Event or venue id</span>
+            <input
+              name="subjectId"
+              autocomplete="off"
+              maxlength="96"
+              required
+              placeholder="event-weekend-device-swap"
+              data-i18n-attr="placeholder:checkoutSubjectIdPlaceholder"
+            />
+          </label>
+          <label>
+            <span data-i18n="checkoutDisplayNameLabel">Display name</span>
+            <input
+              name="customerDisplayName"
+              autocomplete="organization"
+              maxlength="120"
+              required
+              placeholder="Weekend Device Swap Clinic"
+              data-i18n-attr="placeholder:checkoutDisplayNamePlaceholder"
+            />
+          </label>
+          <label>
+            <span data-i18n="checkoutContactLabel">Contact email</span>
+            <input
+              name="customerContact"
+              type="email"
+              autocomplete="email"
+              maxlength="180"
+              placeholder="ops@example.com"
+              data-i18n-attr="placeholder:checkoutContactPlaceholder"
+            />
+          </label>
+          <label>
+            <span data-i18n="checkoutRegionLabel">Pilot region</span>
+            <select name="marketRegion">
+              <option value="CN">CN</option>
+              <option value="US">US</option>
+            </select>
+          </label>
+          <button class="button button-primary" type="submit">
+            <span data-i18n="checkoutSubmit">Continue to Stripe Checkout</span>
+          </button>
+          <p class="checkout-status" data-public-checkout-status data-i18n="checkoutStatusIdle">
+            Enter the same event or venue id you will use in LocalChat before opening checkout.
+          </p>
+        </form>
+      </section>
+
+      <section class="section download-section" id="download">
+        <div class="section-heading">
+          <p data-i18n="navDownload">Download</p>
+          <h2 data-i18n="downloadTitle">Download LocalChat</h2>
+          <span data-i18n="downloadCopy">Choose the device you want to install first. Keep both devices on the same Wi-Fi, hotspot, LAN, or intranet for local transfer.</span>
+        </div>
+        <div class="download-summary" aria-label="Release status">
+          <div>
+            <strong data-i18n="downloadSummaryReleased">Released now</strong>
+            <span data-i18n="downloadSummaryReleasedCopy">macOS, Windows, iOS, Android, and HarmonyOS are available.</span>
+          </div>
+          <div>
+            <strong data-i18n="downloadSummaryLocal">Local-network install path</strong>
+            <span data-i18n="downloadSummaryLocalCopy">No account; transfers stay between reachable devices.</span>
+          </div>
+          <div>
+            <strong data-i18n="downloadSummaryPreparing">Updated for 1.0.9</strong>
+            <span data-i18n="downloadSummaryPreparingCopy">Windows, Apple platform packages, and HarmonyOS were refreshed on 2026-06-24.</span>
+          </div>
+        </div>
+        <div class="download-grid">
+          <article class="download-card" id="macos">
+            <div class="download-card-top">
+              <span class="platform-icon" aria-hidden="true">
+                <img src="assets/icons/platform-macos.png" alt="" width="34" height="34" loading="lazy" />
+              </span>
+              <span class="status-pill released" data-i18n="statusReleased">Released</span>
+            </div>
+            <h3>macOS</h3>
+            <p data-i18n="versionMacosReleased">Version 1.0.9 · 2026-06-24</p>
+            <p class="package-note" data-i18n="macosPackage">ZIP package</p>
+            <a href="https://github.com/Findtop-Technology/LocalChat.me/releases/download/v1.0.9/LocalChat-macos.zip" data-i18n="downloadMacos">Download macOS</a>
+            <small data-i18n="macosReq">macOS 13 or later</small>
+          </article>
+          <article class="download-card" id="windows">
+            <div class="download-card-top">
+              <span class="platform-icon" aria-hidden="true">
+                <img src="assets/icons/platform-windows.png" alt="" width="34" height="34" loading="lazy" />
+              </span>
+              <span class="status-pill released" data-i18n="statusReleased">Released</span>
+            </div>
+            <h3>Windows</h3>
+            <p data-i18n="versionReleased">Version 1.0.9 · 2026-06-24</p>
+            <p class="package-note" data-i18n="windowsPackage">EXE installer</p>
+            <a href="https://github.com/Findtop-Technology/LocalChat.me/releases/download/v1.0.9/LocalChatSetup-1.0.9.exe" data-i18n="downloadWindows">Download Windows</a>
+            <small data-i18n="windowsReq">Windows 10 or later</small>
+          </article>
+          <article class="download-card" id="ios">
+            <div class="download-card-top">
+              <span class="platform-icon" aria-hidden="true">
+                <img src="assets/icons/platform-ios.png" alt="" width="34" height="34" loading="lazy" />
+              </span>
+              <span class="status-pill released" data-i18n="statusReleased">Released</span>
+            </div>
+            <h3>iOS</h3>
+            <p data-i18n="versionReleased">Version 1.0.9 · 2026-06-24</p>
+            <p class="package-note" data-i18n="iosPackage">IPA package</p>
+            <a href="https://github.com/Findtop-Technology/LocalChat.me/releases/download/v1.0.9/LocalChat-1.0.9+202606240802-ios-appstore.ipa" data-i18n="downloadIos">Download iOS package</a>
+            <small data-i18n="iosReq">iOS 14 or later</small>
+          </article>
+          <article class="download-card" id="android">
+            <div class="download-card-top">
+              <span class="platform-icon" aria-hidden="true">
+                <img src="assets/icons/platform-android.png" alt="" width="34" height="34" loading="lazy" />
+              </span>
+              <span class="status-pill released" data-i18n="statusReleased">Released</span>
+            </div>
+            <h3>Android</h3>
+            <p>Version 1.0.9 · 2026-06-25</p>
+            <p class="package-note" data-i18n="androidPackage">APK package</p>
+            <a href="https://github.com/Findtop-Technology/LocalChat.me/releases/download/v1.0.9/LocalChat-1.0.9+2026062519-android-release.apk" data-i18n="downloadApk">Download APK</a>
+            <small data-i18n="androidReq">Android 8.0 or later</small>
+          </article>
+          <article class="download-card" id="harmonyos">
+            <div class="download-card-top">
+              <span class="platform-icon" aria-hidden="true">
+                <img src="assets/icons/platform-harmonyos.png" alt="" width="34" height="34" loading="lazy" />
+              </span>
+              <span class="status-pill released" data-i18n="statusReleased">Released</span>
+            </div>
+            <h3>HarmonyOS</h3>
+            <p data-i18n="harmonyCardStatus">Version 1.0.9 · 2026-06-24</p>
+            <p class="package-note" data-i18n="harmonyPackage">HAP package</p>
+            <a href="https://github.com/Findtop-Technology/LocalChat.me/releases/download/v1.0.9/localchat-main-1.0.9+2026062401-ohos-debug-signed.hap" data-i18n="viewProgress">Download HarmonyOS</a>
+            <small data-i18n="harmonyReq">HarmonyOS NEXT package for compatible devices</small>
+          </article>
+        </div>
+        <p class="reassurance" data-i18n="reassurance">
+          LocalChat does not require an internet account, and chat, files, and calls transfer between the devices you choose.
+        </p>
+      </section>
+
+      <section class="section help-section" id="help">
+        <div class="section-heading">
+          <p data-i18n="lanHelpKicker">Docs & Help</p>
+          <h2 data-i18n="helpTitle">Get LocalChat working nearby</h2>
+        </div>
+        <div class="help-grid">
+          <article>
+            <h3 data-i18n="helpConnectTitle">Cannot find a device?</h3>
+            <p data-i18n="helpConnectCopy">Check local network access, permissions, VPN, guest Wi-Fi, and device trust when chat, files, voice/video calls, or games do not connect.</p>
+          </article>
+          <article>
+            <h3 data-i18n="helpSpeedTitle">Sending big folders?</h3>
+            <p data-i18n="helpSpeedCopy">Keep devices on the same router or hotspot and avoid guest networks, router isolation, or restricted intranet rules.</p>
+          </article>
+          <article>
+            <h3 data-i18n="helpCrossTitle">Need cross-platform setup?</h3>
+            <p data-i18n="helpCrossCopy">Open LocalChat on both devices, then connect by nearby discovery, QR code, connection code, or manual address.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section feedback-section" id="feedback" aria-labelledby="feedback-title">
+        <div class="feedback-copy">
+          <p class="section-kicker">Feedback</p>
+          <h2 id="feedback-title" data-i18n="feedbackTitle">Leave a suggestion for LocalChat</h2>
+          <p data-i18n="feedbackCopy">
+            Tell us what blocked you, what felt useful, or what you want LocalChat to support next.
+            Public messages help other users follow the same product questions.
+          </p>
+          <a class="feedback-mail" href="mailto:feedback@localchat.me">feedback@localchat.me</a>
+        </div>
+        <div class="feedback-panel">
+          <form class="feedback-form" data-feedback-form>
+            <label>
+              <span data-i18n="feedbackNameLabel">Name</span>
+              <input
+                name="name"
+                autocomplete="name"
+                maxlength="60"
+                placeholder="Anonymous user"
+                data-i18n-attr="placeholder:feedbackNamePlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="feedbackCategoryLabel">Topic</span>
+              <select name="category">
+                <option value="suggestion" data-i18n="feedbackCategorySuggestion">Suggestion</option>
+                <option value="bug" data-i18n="feedbackCategoryBug">Bug report</option>
+                <option value="platform" data-i18n="feedbackCategoryPlatform">Platform request</option>
+                <option value="question" data-i18n="feedbackCategoryQuestion">Question</option>
+              </select>
+            </label>
+            <label class="feedback-message-field">
+              <span data-i18n="feedbackMessageLabel">Message</span>
+              <textarea
+                name="message"
+                maxlength="1000"
+                required
+                placeholder="Share your idea or feedback..."
+                data-i18n-attr="placeholder:feedbackMessagePlaceholder"
+              ></textarea>
+            </label>
+            <label>
+              <span data-i18n="feedbackContactLabel">Contact (optional, not public)</span>
+              <input
+                name="contact"
+                autocomplete="email"
+                maxlength="120"
+                placeholder="Email or social handle"
+                data-i18n-attr="placeholder:feedbackContactPlaceholder"
+              />
+            </label>
+            <label class="feedback-hidden" aria-hidden="true">
+              <span>Company</span>
+              <input name="company" tabindex="-1" autocomplete="off" />
+            </label>
+            <button class="button button-primary" type="submit">
+              <span data-i18n="feedbackSubmit">Post feedback</span>
+            </button>
+            <p class="feedback-note" data-i18n="feedbackNote">
+              Feedback is reviewed before it appears publicly. Please do not include passwords, private network addresses, or personal files.
+            </p>
+          </form>
+          <div class="feedback-board" aria-live="polite">
+            <div class="feedback-board-heading">
+              <h3 data-i18n="feedbackRecentTitle">Recent feedback</h3>
+              <button type="button" data-feedback-refresh aria-label="Refresh feedback" data-i18n-attr="aria-label:feedbackRefresh">
+                ↻
+              </button>
+            </div>
+            <p class="feedback-status" data-feedback-status data-i18n="feedbackLoading">Loading recent messages...</p>
+            <div class="feedback-list" data-feedback-list></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/brand/localchat_official_logo.webp" alt="LocalChat" width="116" height="28" />
+      </div>
+      <p data-i18n="footerTagline">Send it nearby. Keep it local.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/privacy.html" data-i18n="privacyPolicy">Privacy policy</a>
+        <a href="/terms.html" data-i18n="termsOfUse">Terms of use</a>
+        <a href="#checkout" data-i18n="navCheckout">Event pack</a>
+        <a href="#feedback" data-i18n="navFeedback">Feedback</a>
+        <a href="#top" data-i18n="backTop">Back to top</a>
+      </nav>
+    </footer>
+
+    <script src="script.js?v=lan-social-20260620"></script>
+  </body>
+</html>

@@ -1,0 +1,129 @@
+{
+  "brand": {
+    "officialLogo": {
+      "source": "brand/localchat_official_logo_source.png",
+      "png": "brand/localchat_official_logo.png",
+      "webp": "brand/localchat_official_logo.webp",
+      "recommendedUse": "Primary LocalChat wordmark for website header, footer, and brand placements"
+    },
+    "officialMark": {
+      "svg": "localchat_app_icon.svg",
+      "source": "brand/localchat_official_mark_1024.png",
+      "webp": "brand/localchat_official_mark_1024.webp",
+      "appleTouchIcon": "brand/localchat_official_mark_180.png",
+      "sizes": {
+        "1024": "brand/localchat_official_mark_1024.png",
+        "512": "brand/localchat_official_mark_512.png",
+        "256": "brand/localchat_official_mark_256.png",
+        "180": "brand/localchat_official_mark_180.png",
+        "128": "brand/localchat_official_mark_128.png",
+        "64": "brand/localchat_official_mark_64.png",
+        "32": "brand/localchat_official_mark_32.png",
+        "16": "brand/localchat_official_mark_16.png"
+      },
+      "recommendedUse": "Square mark derived from the official wordmark source for favicon and touch icons"
+    }
+  },
+  "hero": {
+    "desktop": {
+      "png": "hero/localchat_hero_desktop.png",
+      "webp": "hero/localchat_hero_desktop.webp",
+      "media": "(min-width: 1024px)",
+      "recommendedUse": "Desktop and wide tablet hero visuals"
+    },
+    "tablet": {
+      "png": "hero/localchat_hero_tablet.png",
+      "webp": "hero/localchat_hero_tablet.webp",
+      "media": "(min-width: 700px) and (max-width: 1023px)",
+      "recommendedUse": "Tablet portrait and balanced tablet layouts"
+    },
+    "mobile": {
+      "png": "hero/localchat_hero_mobile.png",
+      "webp": "hero/localchat_hero_mobile.webp",
+      "media": "(max-width: 699px)",
+      "recommendedUse": "Phone-first hero visuals"
+    },
+    "localizedProductShowcase": {
+      "en": "hero/localized/product-showcase-en.webp",
+      "es": "hero/localized/product-showcase-es.webp",
+      "fr": "hero/localized/product-showcase-fr.webp",
+      "ja": "hero/localized/product-showcase-ja.webp",
+      "ko": "hero/localized/product-showcase-ko.webp",
+      "ru": "hero/localized/product-showcase-ru.webp",
+      "zh": "hero/localized/product-showcase-zh.webp",
+      "source": "docs/design/localchat-me/generated/source/hero-localized/",
+      "recommendedUse": "Homepage product hero image selected by current language"
+    }
+  },
+  "pages": {
+    "product": {
+      "webp": "pages/product_workspace_showcase.webp",
+      "recommendedUse": "Product page hero and product workflow sections"
+    },
+    "security": {
+      "webp": "pages/security_local_first_showcase.webp",
+      "recommendedUse": "Security page local-first hero and connection controls"
+    },
+    "releases": {
+      "webp": "pages/releases_diary_showcase.webp",
+      "recommendedUse": "Release diary hero or release overview visual"
+    },
+    "download": {
+      "webp": "pages/download_platform_showcase.webp",
+      "recommendedUse": "Download page platform chooser hero"
+    },
+    "help": {
+      "webp": "pages/help_support_showcase.webp",
+      "recommendedUse": "Help center hero and support status visual"
+    }
+  },
+  "lanSocial": {
+    "product": {
+      "webp": "lan-social/product_lan_social_showcase_v1.webp",
+      "source": "docs/design/localchat-me/generated/source/lan-social-assets/product_lan_social_showcase_v1_source.png",
+      "recommendedUse": "Homepage or product page hero for the LAN social repositioning"
+    },
+    "useCases": {
+      "webp": "lan-social/use_cases_collage_v1.webp",
+      "source": "docs/design/localchat-me/generated/source/lan-social-assets/use_cases_collage_v1_source.png",
+      "recommendedUse": "Use-cases page hero or scenario band"
+    },
+    "games": {
+      "webp": "lan-social/lan_games_showcase_v1.webp",
+      "source": "docs/design/localchat-me/generated/source/lan-social-assets/lan_games_showcase_v1_source.png",
+      "recommendedUse": "LAN games page hero; includes social-play/no-cash framing"
+    },
+    "security": {
+      "webp": "lan-social/security_local_first_showcase_v1.webp",
+      "source": "docs/design/localchat-me/generated/source/lan-social-assets/security_local_first_showcase_v1_source.png",
+      "recommendedUse": "Security/privacy page local-first diagram with voice/video calls"
+    },
+    "downloadSupport": {
+      "webp": "lan-social/download_support_showcase_v1.webp",
+      "source": "docs/design/localchat-me/generated/source/lan-social-assets/download_support_showcase_v1_source.png",
+      "recommendedUse": "Download and help pages; platform chooser plus setup checks"
+    }
+  },
+  "scenarios": {
+    "home": {
+      "webp": "scenarios/scenario_home.webp",
+      "recommendedUse": "Home sharing scenario card"
+    },
+    "studio": {
+      "webp": "scenarios/scenario_studio.webp",
+      "recommendedUse": "Studio or media workflow scenario card"
+    },
+    "office": {
+      "webp": "scenarios/scenario_office.webp",
+      "recommendedUse": "Office document sharing scenario card"
+    },
+    "classroom": {
+      "webp": "scenarios/scenario_classroom.webp",
+      "recommendedUse": "Classroom material sharing scenario card"
+    },
+    "travelLan": {
+      "webp": "scenarios/scenario_travel_lan.webp",
+      "recommendedUse": "Travel or hotel LAN transfer scenario card"
+    }
+  }
+}
